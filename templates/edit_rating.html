@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+{% from 'bootstrap5/form.html' import render_form %}
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>{{book.title}}</h2>
+<h3>{{book.author}}</h3>
+<p>Current rating: {{book.rating}}</p>
+{{ render_form(form, novalidate=true) }}
+</body>
+</html>
